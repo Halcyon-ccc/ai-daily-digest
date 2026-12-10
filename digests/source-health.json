@@ -57,9 +57,9 @@
     },
     "https://www.reddit.com/r/StableDiffusion/top/.rss?t=day": {
       "name": "r/StableDiffusion",
-      "consecutiveFailures": 13,
-      "lastAttempt": "2026-12-07T07:51:39.886Z",
-      "lastError": "HTTP 404"
+      "consecutiveFailures": 14,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
+      "lastError": "HTTP 429"
     },
     "https://www.reddit.com/r/comfyui/top/.rss?t=day": {
       "name": "r/comfyui",
@@ -75,8 +75,8 @@
     },
     "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day": {
       "name": "r/LocalLLaMA",
-      "consecutiveFailures": 11,
-      "lastAttempt": "2026-12-07T07:51:39.886Z",
+      "consecutiveFailures": 12,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 404"
     },
     "https://www.reddit.com/r/MachineLearning/top/.rss?t=day": {
@@ -117,183 +117,189 @@
     },
     "http://localhost:1200/twitter/user/grok": {
       "name": "𝕏 @grok",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/xingpt": {
       "name": "𝕏 @xingpt",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/FinanceYF5": {
       "name": "𝕏 @FinanceYF5",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/sodawhite_dev": {
       "name": "𝕏 @sodawhite_dev",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/yetone": {
       "name": "𝕏 @yetone",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/runes_leo": {
       "name": "𝕏 @runes_leo",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/abskoop": {
       "name": "𝕏 @abskoop",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/egeberkina": {
       "name": "𝕏 @egeberkina",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/vasuman": {
       "name": "𝕏 @vasuman",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/eptwts": {
       "name": "𝕏 @eptwts",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/EXM7777": {
       "name": "𝕏 @EXM7777",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/steipete": {
       "name": "𝕏 @steipete",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/rileybrown": {
       "name": "𝕏 @rileybrown",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/yangyi": {
       "name": "𝕏 @yangyi",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/manateelazycat": {
       "name": "𝕏 @manateelazycat",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/lifesinger": {
       "name": "𝕏 @lifesinger",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/yuxiyou": {
       "name": "𝕏 @yuxiyou",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/gregisenberg": {
       "name": "𝕏 @gregisenberg",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/oran_ge": {
       "name": "𝕏 @oran_ge",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/LangChain": {
       "name": "𝕏 @LangChain",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/OpenAI": {
       "name": "𝕏 @OpenAI",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/AnthropicAI": {
       "name": "𝕏 @AnthropicAI",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/Khazix0918": {
       "name": "𝕏 @Khazix0918",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/dotey": {
       "name": "𝕏 @dotey",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/deepseek_ai": {
       "name": "𝕏 @deepseek_ai",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/_akhaliq": {
       "name": "𝕏 @_akhaliq",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/DrJimFan": {
       "name": "𝕏 @DrJimFan",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/hardmaru": {
       "name": "𝕏 @hardmaru",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/LumaLabsAI": {
       "name": "𝕏 @LumaLabsAI",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
     "http://localhost:1200/twitter/user/huggingface": {
       "name": "𝕏 @huggingface",
-      "consecutiveFailures": 6,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 7,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
+    },
+    "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml": {
+      "name": "chiark.greenend.org.uk/~sgtatham",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-10T14:16:41.910Z",
+      "lastError": "ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
     }
   }
 }
