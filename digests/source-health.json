@@ -3,56 +3,56 @@
   "sources": {
     "https://utcc.utoronto.ca/~cks/space/blog/?atom": {
       "name": "utcc.utoronto.ca/~cks",
-      "consecutiveFailures": 40,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 41,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "HTTP 403"
     },
     "https://rachelbythebay.com/w/atom.xml": {
       "name": "rachelbythebay.com",
-      "consecutiveFailures": 40,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 41,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "ECONNREFUSED: Unable to connect. Is the computer able to access the url?"
     },
     "https://joanwestenberg.com/rss": {
       "name": "joanwestenberg.com",
-      "consecutiveFailures": 40,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 41,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "HTTP 404"
     },
     "https://www.tedunangst.com/flak/rss": {
       "name": "tedunangst.com",
-      "consecutiveFailures": 40,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 41,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "getaddrinfo ENOTFOUND www.tedunangst.com"
     },
     "https://stability.ai/blog/feed": {
       "name": "Stability AI Blog",
-      "consecutiveFailures": 40,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 41,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "HTTP 404"
     },
     "https://research.runwayml.com/feed.xml": {
       "name": "Runway Research",
-      "consecutiveFailures": 40,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 41,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "HTTP 404"
     },
     "https://www.reddit.com/r/singularity/top/.rss?t=day": {
       "name": "r/singularity",
-      "consecutiveFailures": 26,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 27,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "HTTP 404"
     },
     "https://www.reddit.com/r/midjourney/top/.rss?t=day": {
       "name": "r/midjourney",
-      "consecutiveFailures": 16,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 17,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "HTTP 429"
     },
     "https://skyfall.dev/rss.xml": {
       "name": "skyfall.dev",
-      "consecutiveFailures": 14,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 15,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "HTTP 404"
     },
     "https://www.reddit.com/r/StableDiffusion/top/.rss?t=day": {
@@ -81,8 +81,8 @@
     },
     "https://www.reddit.com/r/MachineLearning/top/.rss?t=day": {
       "name": "r/MachineLearning",
-      "consecutiveFailures": 11,
-      "lastAttempt": "2026-12-08T10:48:23.797Z",
+      "consecutiveFailures": 12,
+      "lastAttempt": "2026-12-11T14:53:47.484Z",
       "lastError": "HTTP 429"
     },
     "https://hey.paris/index.xml": {
@@ -294,12 +294,6 @@
       "consecutiveFailures": 7,
       "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
-    },
-    "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml": {
-      "name": "chiark.greenend.org.uk/~sgtatham",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-10T14:16:41.910Z",
-      "lastError": "ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
     }
   }
 }
