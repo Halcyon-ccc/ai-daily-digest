@@ -63,14 +63,14 @@
     },
     "https://www.reddit.com/r/comfyui/top/.rss?t=day": {
       "name": "r/comfyui",
-      "consecutiveFailures": 13,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 14,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
       "lastError": "HTTP 404"
     },
     "https://www.reddit.com/r/programming/top/.rss?t=day": {
       "name": "r/programming",
-      "consecutiveFailures": 12,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 13,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
       "lastError": "HTTP 429"
     },
     "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day": {
@@ -87,32 +87,32 @@
     },
     "https://hey.paris/index.xml": {
       "name": "hey.paris",
-      "consecutiveFailures": 10,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 11,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
       "lastError": "getaddrinfo ENOTFOUND hey.paris"
     },
     "https://lcamtuf.substack.com/feed": {
       "name": "lcamtuf.substack.com",
-      "consecutiveFailures": 8,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 9,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
       "lastError": "HTTP 403"
     },
     "https://garymarcus.substack.com/feed": {
       "name": "garymarcus.substack.com",
-      "consecutiveFailures": 8,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 9,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
       "lastError": "HTTP 403"
     },
     "https://gwern.substack.com/feed": {
       "name": "gwern.net",
-      "consecutiveFailures": 8,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 9,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
       "lastError": "HTTP 403"
     },
     "https://worksonmymachine.substack.com/feed": {
       "name": "worksonmymachine.substack.com",
-      "consecutiveFailures": 8,
-      "lastAttempt": "2026-12-09T11:04:00.859Z",
+      "consecutiveFailures": 9,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
       "lastError": "HTTP 403"
     },
     "http://localhost:1200/twitter/user/grok": {
@@ -294,6 +294,60 @@
       "consecutiveFailures": 7,
       "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
+    },
+    "https://www.seangoedecke.com/rss.xml": {
+      "name": "seangoedecke.com",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "timeout"
+    },
+    "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml": {
+      "name": "chiark.greenend.org.uk/~sgtatham",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+    },
+    "https://rss.arxiv.org/rss/cs.MA": {
+      "name": "arXiv Multiagent Systems",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "empty feed"
+    },
+    "https://rss.arxiv.org/rss/cs.CL": {
+      "name": "arXiv Computation and Language",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "empty feed"
+    },
+    "https://rss.arxiv.org/rss/cs.LG": {
+      "name": "arXiv Machine Learning",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "empty feed"
+    },
+    "https://rss.arxiv.org/rss/cs.CR": {
+      "name": "arXiv Cryptography and Security",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "empty feed"
+    },
+    "https://rss.arxiv.org/rss/cs.CV": {
+      "name": "arXiv Computer Vision",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "empty feed"
+    },
+    "https://rss.arxiv.org/rss/cs.SD": {
+      "name": "arXiv Sound",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "empty feed"
+    },
+    "https://rss.arxiv.org/rss/eess.AS": {
+      "name": "arXiv Audio and Speech Processing",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastError": "empty feed"
     }
   }
 }
