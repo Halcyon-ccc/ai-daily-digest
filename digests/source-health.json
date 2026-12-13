@@ -295,58 +295,52 @@
       "lastAttempt": "2026-12-10T14:16:41.910Z",
       "lastError": "HTTP 503"
     },
-    "https://www.seangoedecke.com/rss.xml": {
-      "name": "seangoedecke.com",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
-      "lastError": "timeout"
-    },
-    "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml": {
-      "name": "chiark.greenend.org.uk/~sgtatham",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
-      "lastError": "ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
-    },
     "https://rss.arxiv.org/rss/cs.MA": {
       "name": "arXiv Multiagent Systems",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 2,
+      "lastAttempt": "2026-12-13T13:11:59.704Z",
       "lastError": "empty feed"
     },
     "https://rss.arxiv.org/rss/cs.CL": {
       "name": "arXiv Computation and Language",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 2,
+      "lastAttempt": "2026-12-13T13:11:59.704Z",
       "lastError": "empty feed"
     },
     "https://rss.arxiv.org/rss/cs.LG": {
       "name": "arXiv Machine Learning",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 2,
+      "lastAttempt": "2026-12-13T13:11:59.704Z",
       "lastError": "empty feed"
     },
     "https://rss.arxiv.org/rss/cs.CR": {
       "name": "arXiv Cryptography and Security",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 2,
+      "lastAttempt": "2026-12-13T13:11:59.704Z",
       "lastError": "empty feed"
     },
     "https://rss.arxiv.org/rss/cs.CV": {
       "name": "arXiv Computer Vision",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 2,
+      "lastAttempt": "2026-12-13T13:11:59.704Z",
       "lastError": "empty feed"
     },
     "https://rss.arxiv.org/rss/cs.SD": {
       "name": "arXiv Sound",
-      "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 2,
+      "lastAttempt": "2026-12-13T13:11:59.704Z",
       "lastError": "empty feed"
     },
     "https://rss.arxiv.org/rss/eess.AS": {
       "name": "arXiv Audio and Speech Processing",
+      "consecutiveFailures": 2,
+      "lastAttempt": "2026-12-13T13:11:59.704Z",
+      "lastError": "empty feed"
+    },
+    "https://rss.arxiv.org/rss/cs.AI": {
+      "name": "arXiv Artificial Intelligence",
       "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "lastAttempt": "2026-12-13T13:11:59.704Z",
       "lastError": "empty feed"
     }
   }
