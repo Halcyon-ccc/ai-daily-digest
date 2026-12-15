@@ -3,56 +3,56 @@
   "sources": {
     "https://utcc.utoronto.ca/~cks/space/blog/?atom": {
       "name": "utcc.utoronto.ca/~cks",
-      "consecutiveFailures": 41,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 42,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 403"
     },
     "https://rachelbythebay.com/w/atom.xml": {
       "name": "rachelbythebay.com",
-      "consecutiveFailures": 41,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 42,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "ECONNREFUSED: Unable to connect. Is the computer able to access the url?"
     },
     "https://joanwestenberg.com/rss": {
       "name": "joanwestenberg.com",
-      "consecutiveFailures": 41,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 42,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 404"
     },
     "https://www.tedunangst.com/flak/rss": {
       "name": "tedunangst.com",
-      "consecutiveFailures": 41,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 42,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "getaddrinfo ENOTFOUND www.tedunangst.com"
     },
     "https://stability.ai/blog/feed": {
       "name": "Stability AI Blog",
-      "consecutiveFailures": 41,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 42,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 404"
     },
     "https://research.runwayml.com/feed.xml": {
       "name": "Runway Research",
-      "consecutiveFailures": 41,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 42,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 404"
     },
     "https://www.reddit.com/r/singularity/top/.rss?t=day": {
       "name": "r/singularity",
-      "consecutiveFailures": 27,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
-      "lastError": "HTTP 404"
+      "consecutiveFailures": 28,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
+      "lastError": "HTTP 429"
     },
     "https://www.reddit.com/r/midjourney/top/.rss?t=day": {
       "name": "r/midjourney",
-      "consecutiveFailures": 17,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 18,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 429"
     },
     "https://skyfall.dev/rss.xml": {
       "name": "skyfall.dev",
-      "consecutiveFailures": 15,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 16,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 404"
     },
     "https://www.reddit.com/r/StableDiffusion/top/.rss?t=day": {
@@ -63,14 +63,14 @@
     },
     "https://www.reddit.com/r/comfyui/top/.rss?t=day": {
       "name": "r/comfyui",
-      "consecutiveFailures": 14,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 15,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 404"
     },
     "https://www.reddit.com/r/programming/top/.rss?t=day": {
       "name": "r/programming",
-      "consecutiveFailures": 13,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 14,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 429"
     },
     "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day": {
@@ -81,38 +81,32 @@
     },
     "https://www.reddit.com/r/MachineLearning/top/.rss?t=day": {
       "name": "r/MachineLearning",
-      "consecutiveFailures": 12,
-      "lastAttempt": "2026-12-11T14:53:47.484Z",
+      "consecutiveFailures": 13,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 429"
-    },
-    "https://hey.paris/index.xml": {
-      "name": "hey.paris",
-      "consecutiveFailures": 11,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
-      "lastError": "getaddrinfo ENOTFOUND hey.paris"
     },
     "https://lcamtuf.substack.com/feed": {
       "name": "lcamtuf.substack.com",
-      "consecutiveFailures": 9,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 10,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 403"
     },
     "https://garymarcus.substack.com/feed": {
       "name": "garymarcus.substack.com",
-      "consecutiveFailures": 9,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 10,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 403"
     },
     "https://gwern.substack.com/feed": {
       "name": "gwern.net",
-      "consecutiveFailures": 9,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 10,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 403"
     },
     "https://worksonmymachine.substack.com/feed": {
       "name": "worksonmymachine.substack.com",
-      "consecutiveFailures": 9,
-      "lastAttempt": "2026-12-12T14:40:31.520Z",
+      "consecutiveFailures": 10,
+      "lastAttempt": "2026-12-15T19:25:34.107Z",
       "lastError": "HTTP 403"
     },
     "http://localhost:1200/twitter/user/grok": {
