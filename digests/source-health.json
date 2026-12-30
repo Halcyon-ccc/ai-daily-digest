@@ -85,65 +85,29 @@
       "lastAttempt": "2026-12-29T06:56:33.380Z",
       "lastError": "HTTP 404"
     },
-    "https://rss.arxiv.org/rss/cs.MA": {
-      "name": "arXiv Multiagent Systems",
-      "consecutiveFailures": 4,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "empty feed"
-    },
-    "https://rss.arxiv.org/rss/cs.AI": {
-      "name": "arXiv Artificial Intelligence",
-      "consecutiveFailures": 4,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "empty feed"
-    },
-    "https://rss.arxiv.org/rss/cs.CL": {
-      "name": "arXiv Computation and Language",
-      "consecutiveFailures": 4,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "empty feed"
-    },
-    "https://rss.arxiv.org/rss/cs.LG": {
-      "name": "arXiv Machine Learning",
-      "consecutiveFailures": 4,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "empty feed"
-    },
-    "https://rss.arxiv.org/rss/cs.CR": {
-      "name": "arXiv Cryptography and Security",
-      "consecutiveFailures": 4,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "empty feed"
-    },
-    "https://rss.arxiv.org/rss/cs.CV": {
-      "name": "arXiv Computer Vision",
-      "consecutiveFailures": 4,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "empty feed"
-    },
-    "https://rss.arxiv.org/rss/cs.SD": {
-      "name": "arXiv Sound",
-      "consecutiveFailures": 4,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "empty feed"
-    },
-    "https://rss.arxiv.org/rss/eess.AS": {
-      "name": "arXiv Audio and Speech Processing",
-      "consecutiveFailures": 4,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "empty feed"
-    },
-    "https://shkspr.mobi/blog/feed/": {
-      "name": "shkspr.mobi",
+    "https://lcamtuf.substack.com/feed": {
+      "name": "lcamtuf.substack.com",
       "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "HTTP 415"
+      "lastAttempt": "2026-12-30T06:00:28.664Z",
+      "lastError": "HTTP 403"
     },
-    "https://the-decoder.com/feed/": {
-      "name": "The Decoder",
+    "https://garymarcus.substack.com/feed": {
+      "name": "garymarcus.substack.com",
       "consecutiveFailures": 1,
-      "lastAttempt": "2026-12-29T06:56:33.380Z",
-      "lastError": "timeout"
+      "lastAttempt": "2026-12-30T06:00:28.664Z",
+      "lastError": "HTTP 403"
+    },
+    "https://gwern.substack.com/feed": {
+      "name": "gwern.net",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-30T06:00:28.664Z",
+      "lastError": "HTTP 403"
+    },
+    "https://worksonmymachine.substack.com/feed": {
+      "name": "worksonmymachine.substack.com",
+      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-30T06:00:28.664Z",
+      "lastError": "HTTP 403"
     }
   }
 }
